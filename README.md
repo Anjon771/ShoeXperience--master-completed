@@ -1,19 +1,20 @@
+# Speed Nine
 
-#    ShoeXperience Hero Slider
+a running shoe shop website where a shoe runs faster and faster on a treadmill as you scroll It works on phones and computers.
 
-Dive into the fantastical world of ShoeXperience Hero Slider – an imaginary showcase of animated shoes that brings your wildest footwear dreams to life. Immerse yourself in a virtual journey where each step is a spectacle, crafted with enchanting animations and vibrant designs. This fictional project aims to redefine the way we perceive and showcase shoes, introducing a blend of creativity and technology for an unparalleled ShoeXperience. Join us in this whimsical adventure and let your imagination walk in style!
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-## Features
+## Run it
 
+Open `index.html` in a browser. There is nothing to install.
 
-- Stunning hero section/slider with animated shoes
-- Responsive design for various screen sizes
-- Customizable styles and animations
+## Change it
 
-## Screenshot
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-![ShoeXperience Hero Slider](https://i.imgur.com/zaIydC1.png)
+This is a demo. Orders are not sent anywhere.
 
-## URL
+## Source
 
-https://shoexperience.netlify.app
+ShoeXperience Hero Slider The page, styles and scripts were rewritten; the images come from the original.
